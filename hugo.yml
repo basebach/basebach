@@ -52,12 +52,10 @@ params:
 
   homeInfoParams:
     Title: "Welcome! \U0001F44B"
-    Content: "At BaseBach, we specialize in providing expert consulting services and
-    innovative digital products to help businesses and creators succeed in the digital age.
-    Our services are designed to empower you with tailored strategies, actionable insights,
-    and cutting-edge tools that drive growth and efficiency.
-    Whether you need guidance to optimize operations or digital solutions to streamline your workflow,
-    BaseBach is here to support your journey to success."
+    Content: "Basebach helps clients unlock practical ways to earn money online, 
+    build profitable freelance careers, and grow their digital presence. 
+    We provide actionable strategies, training courses, and 1-on-1 career coaching to turn skills 
+    into reliable income, alongside hands-on digital marketing, content creation, and online business solutions to help you scale."
   
   socialIcons:
     - name: "rss"
