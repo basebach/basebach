@@ -1,0 +1,17 @@
+{{ define "main" }}
+{{ partial "home_info.html" . }}
+{{ $pag := .Paginate (where site.RegularPages "Type" "in" site.Params.mainSections) 6 }}
+{{ range $pag.Pages }}
+<article class="post-entry">
+  <header class="entry-header"><h2>{{ .Title }}</h2></header>
+  {{ if not (.Param "hideSummary") }}<div class="entry-content"><p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p></div>{{ end }}
+  <a class="entry-link" href="{{ .Permalink }}" aria-label="Read {{ .Title | plainify }}"></a>
+</article>
+{{ end }}
+{{ if gt $pag.TotalPages 1 }}
+<footer class="page-footer"><nav class="pagination">
+  {{ if $pag.HasPrev }}<a class="prev" href="{{ $pag.Prev.URL | absURL }}">«&nbsp;{{ i18n "prev_page" }}&nbsp;«</a>{{ end }}
+  {{ if $pag.HasNext }}<a class="next" href="{{ $pag.Next.URL | absURL }}">{{ i18n "next_page" }}&nbsp;»</a>{{ end }}
+</nav></footer>
+{{ end }}
+{{ end }}
