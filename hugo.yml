@@ -9,7 +9,7 @@ rssLimit: 25
 permalinks:
   blog: /:slug/
 
-googleAnalytics: 
+googleAnalytics: G-CJ1XGSZQKH
 enableRobotsTXT: true
 enableEmoji: true
 sitemap:
@@ -43,6 +43,7 @@ params:
   math: true
   social: true
 
+  googleTagManagerID: GTM-WQGR3G4
   privacypolicy: /pages/privacy
 
   label:
